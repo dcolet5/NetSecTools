@@ -19,11 +19,11 @@ I build [**netsectools.com**](https://netsectools.com): free security and networ
 | Decode a JWT and find weak settings | [JWT Decoder](https://netsectools.com/jwt-decoder/) |
 | Know which vulnerabilities are being exploited now | [Exploited This Week](https://netsectools.com/exploited-this-week/) |
 
-There are 55 tools in total, plus [step-by-step guides](https://netsectools.com/blog/).
+There are 64 tools in total, plus [step-by-step guides](https://netsectools.com/blog/).
 
 ## How it is built
 
-- **Private by design.** 33 tools run entirely in your browser, so what you type never leaves your device. No cookies, no ads.
+- **Private by design.** 41 tools run entirely in your browser, so what you type never leaves your device. No cookies, no ads.
 - **Honest results.** If a check cannot be completed, the audit says so instead of counting it as a failure.
 - **Small stack.** Astro and TypeScript, with Cloudflare Pages Functions for the checks a browser cannot make.
 - **Tested.** Automated tests run on every change before it goes live.
