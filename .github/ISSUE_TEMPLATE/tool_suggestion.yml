@@ -1,0 +1,28 @@
+name: Tool suggestion
+description: Suggest a new tool or an improvement to an existing one
+title: "[Tool] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Do not post passwords, API keys, real tokens or private data. Use made-up examples.
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: The task or problem the tool would help you with.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: What you would enter and what you would like to see, or a link to something similar.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send it
+      options:
+        - label: I have removed secrets and private data.
+          required: true
