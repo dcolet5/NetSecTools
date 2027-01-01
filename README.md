@@ -32,7 +32,7 @@ The website's source code is private. The badges are public.
 
 ## Add a security badge to your README
 
-[**netsectools-badges**](https://github.com/dcolet5/netsectools-badges) shows how to add live badges like the ones above for your own domain.
+[**netsectools-badges**](https://github.com/dcolet5/netsectools-badges) shows how to add live badges like the ones above for your own domain, and includes a GitHub Action that fails CI when the grade drops.
 
 ## Contact
 
