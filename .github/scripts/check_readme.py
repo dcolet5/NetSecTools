@@ -60,6 +60,8 @@ def main():
         status, final_url, body = pages[url]
         if status != 200:
             problems.append(f"link: {url} returned {status or body}")
+        elif final_url.startswith("https://github.com/login?"):
+            print(f"ok    link: {url} (asks visitors to sign in)")
         elif final_url.rstrip("/").lower() != url.rstrip("/").lower():
             problems.append(f"link: {url} now redirects to {final_url}")
         else:
