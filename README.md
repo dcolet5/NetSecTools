@@ -36,4 +36,6 @@ The website's source code is private. The badges are public.
 
 ## Contact
 
-Found a bug or missing a tool? [Write to me here](https://netsectools.com/contact/).
+Found a bug or missing a tool? [Open an issue](https://github.com/dcolet5/NetSecTools/issues/new/choose).
+
+Issues are public, so do not post passwords, tokens or private data. For anything private, or a security problem in the site, [write to me here](https://netsectools.com/contact/).
